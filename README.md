@@ -139,6 +139,4 @@ Through this task, I gained practical knowledge of Embedded C programming, STM32
 
 [![DC Motor Speed and Direction Control using STM32 Nucleo](https://img.youtube.com/vi/i9g5u_EkZAw/hqdefault.jpg)](https://youtube.com/shorts/i9g5u_EkZAw?feature=share)
 
-[▶ Click here to watch the working demonstration](https://youtube.com/shorts/i9g5u_EkZAw?feature=share)
-
 ---
